@@ -1,0 +1,77 @@
+KNN (K-Nearest Neighbors) is a Machine Learning algorithm that finds similar items or people based on their features.
+It works on a simple idea:
+
+“Things that are similar are usually close to each other.”
+
+The algorithm looks at K nearest neighbors (similar items) and makes a prediction based on them.
+
+2. Netflix Recommendation Using KNN 🎬
+
+Imagine Netflix recommending movies to you.
+
+Netflix stores data like:
+
+User	Action Movies	Comedy Movies	Rating Pattern
+User A	5	4	Likes fun movies
+User B	4	5	Similar taste
+User C	1	2	Different taste
+
+Now suppose User A watched a new movie.
+
+Netflix will:
+
+Compare User A's preferences with other users.
+
+Find users with similar taste.
+
+Recommend movies liked by those similar users.
+
+So if User B likes a movie, Netflix recommends it to User A.
+
+This is exactly how KNN recommendation works.
+
+3. Small Similarity Example
+
+Suppose we have 3 users and their movie ratings:
+
+User	Action	Comedy
+A	5	4
+B	4	5
+C	1	2
+
+User A wants recommendation.
+
+Step 1: Measure similarity (distance)
+
+Distance formula used in KNN: d = sqrt((x2-x1)^2 + (y2-y1)^2)
+Where
+
+x = Action rating
+
+y = Comedy rating
+Step 2: Calculate distances
+
+Distance between A and B
+
+(5−4)2+(4−5)2(5−4)2+(4−5)2
+	
+= √(1 + 1)
+= 1.41
+
+Distance between A and C
+
+(5−1)2+(4−2)2(5−1)2+(4−2)2
+	​
+= √(16 + 4)
+= 4.47
+
+Step 3: Find Nearest Neighbor
+User	Distance from A
+B	1.41
+C	4.47
+
+Nearest neighbor = User B
+
+Step 4: Recommendation
+
+If User B liked the movie "Avengers", Netflix will recommend it to User A because their tastes are similar.

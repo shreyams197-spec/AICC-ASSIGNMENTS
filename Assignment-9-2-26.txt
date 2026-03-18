@@ -1,0 +1,33 @@
+Assignment Name: AI Around Me
+Description:
+List of 10 real-life AI applications used daily and how Machine Learning works behind them.
+1️⃣ Google Search
+AI ranks search results based on relevance.
+ML learns from user clicks and search history to improve results.
+2️⃣ YouTube Recommendations
+AI suggests videos based on what we watch.
+ML analyzes watch history, likes, and time spent on videos.
+3️⃣ Instagram/Facebook Feed
+AI shows posts based on interests.
+ML studies user interactions like likes, comments, and shares.
+4️⃣ Google Maps
+AI predicts traffic and fastest routes.
+ML analyzes real-time traffic data and past travel patterns.
+5️⃣ Voice Assistants (Alexa/Google Assistant)
+AI understands voice commands.
+ML uses speech recognition and natural language processing.
+6️⃣ Email Spam Filter
+AI detects spam emails automatically.
+ML learns from labeled spam and non-spam emails.
+7️⃣ Netflix Recommendations
+AI suggests movies and shows.
+ML analyzes viewing history and ratings.
+8️⃣ Online Shopping (Amazon/Flipkart)
+AI recommends products.
+ML studies past searches and purchases.
+9️⃣ Face Unlock in Mobile
+AI recognizes your face.
+ML compares facial features with stored data.
+🔟 ChatGPT
+AI answers questions and generates text.
+ML is trained on large datasets to understand and respond like humans.

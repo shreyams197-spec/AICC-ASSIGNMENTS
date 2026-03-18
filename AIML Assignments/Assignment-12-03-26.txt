@@ -1,0 +1,49 @@
+*Assignment (12/03/2026)*
+
+*Assignment Name* : Decision Tree on Paper
+*Description* : Draw a decision tree predicting whether you should play outside.
+
+Objective
+
+A Decision Tree is a machine learning model that makes decisions by asking a series of questions. Each question splits the data until a final decision is reached.
+
+In this assignment, we create a simple decision tree to predict whether we should play outside or not based on weather conditions.
+
+Factors Used
+
+Weather
+
+Temperature
+
+Wind
+
+Decision Tree (Draw This on Paper)
+                 Weather
+               /    |     \
+            Sunny  Rainy  Cloudy
+             /        |       \
+      Temperature     Wind     Play
+        /     \      /    \
+      Hot    Mild  Strong Weak
+      No      Yes    No     Yes
+Explanation
+
+First, check the Weather condition.
+
+If the weather is Sunny, check the Temperature:
+
+If Hot → Do Not Play
+
+If Mild → Play
+
+If the weather is Rainy, check the Wind:
+
+If Strong → Do Not Play
+
+If Weak → Play
+
+If the weather is Cloudy → Play
+
+Conclusion
+
+A Decision Tree helps in making decisions by breaking a problem into smaller questions. It is widely used in machine learning for classification and prediction tasks.

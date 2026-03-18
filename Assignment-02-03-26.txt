@@ -1,0 +1,118 @@
+*Assignment (02/03/2026)*
+
+*Assignment Name* : ML Idea Generator
+*Description* : Suggest ML problems in college, healthcare, shopping and describe input → output.
+Suggest Machine Learning problems in:
+
+ College
+
+ Healthcare
+
+ Shopping
+And describe Input → Output
+
+College Domain – Student Performance Predictor
+ Problem:
+
+Predict whether a student will pass or fail.
+
+ Input:
+
+Attendance percentage
+
+Internal marks
+
+Assignment scores
+
+Study hours
+
+Previous semester GPA
+
+ Output:
+
+Pass / Fail
+OR
+
+Predicted final score
+
+ ML Type:
+
+Classification (Pass/Fail)
+Regression (Final Marks)
+
+1.College Domain – Placement Prediction System
+ Problem:
+
+Predict if a student will get placed.
+
+ Input:
+
+CGPA
+
+Technical skills score
+
+Communication score
+
+Internship experience (Yes/No)
+
+Aptitude test marks
+
+ Output:
+
+Placed / Not Placed
+
+Probability of getting placed (%)
+
+ ML Type:
+
+Classification
+
+2.Healthcare – Disease Prediction System
+Problem:
+
+Predict risk of disease (e.g., diabetes).
+
+ Input:
+
+Age
+
+BMI
+
+Blood pressure
+
+Sugar level
+
+Family history
+
+ Output:
+
+Disease Risk (Low / Medium / High)
+
+Probability score
+
+ ML Type:
+
+Classification
+
+3.Shopping – Product Recommendation System
+ Problem:
+
+Recommend products to users.
+
+ Input:
+
+User purchase history
+
+Browsing history
+
+Product ratings
+
+Cart items
+
+ Output:
+
+List of recommended products
+
+ ML Type:
+
+Recommendation System (Collaborative Filtering)
