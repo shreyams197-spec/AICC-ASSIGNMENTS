@@ -1,0 +1,47 @@
+5 Word Pairs with Explanation
+1️⃣ Happy – Joyful
+✅ Very high similarity
+Both express positive emotions and happiness
+Used in similar contexts
+
+👉 Example:
+"I feel happy" ≈ "I feel joyful"
+
+2️⃣ Car – Automobile
+✅ Almost identical meaning
+Automobile is a formal word for car
+
+👉 These are synonyms
+
+3️⃣ Teacher – Student
+⚠️ Related but opposite roles
+Both belong to education domain
+One teaches, the other learns
+
+👉 This is contextual similarity
+
+4️⃣ Hot – Cold
+❌ Opposite meanings
+But still semantically related because both describe temperature
+
+👉 These are antonyms
+
+5️⃣ Dog – Puppy
+✅ Strong relationship
+Puppy is a young dog
+Shows hierarchical similarity
+🔹 Key Observations
+
+✅ Words can be similar in different ways:
+
+Synonyms → same meaning
+Antonyms → opposite but related
+Contextual → used in same domain
+Hierarchical → one is a type of another
+🔹 Conclusion
+
+Semantic similarity helps computers understand relationships between words, which is useful in:
+
+Chatbots
+Search engines
+Text analysis

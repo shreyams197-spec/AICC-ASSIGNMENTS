@@ -1,0 +1,79 @@
+What is Prompt Engineering?
+
+Prompt engineering is the skill of writing clear, detailed, and structured inputs to get better results from AI tools like ChatGPT.
+
+🔹 1️⃣ Resume Prompt
+❌ Weak Prompt
+
+“Make my resume”
+
+👉 Problem:
+
+No details
+No role specified
+Output will be generic
+✅ Strong Prompt
+
+“Create a professional resume for a B.Tech student specializing in AI/ML with skills in Python, Machine Learning, and projects like spam classifier and sentiment analysis. Include summary, skills, projects, and education.”
+
+👉 Why Strong?
+
+Specifies role
+Includes skills
+Mentions projects
+Defines structure
+🔹 2️⃣ Business Idea Prompt
+❌ Weak Prompt
+
+“Give business ideas”
+
+👉 Problem:
+
+Too vague
+No domain or constraints
+✅ Strong Prompt
+
+“Suggest 3 innovative low-cost business ideas for college students in India related to AI or technology. Include target users, required investment, and earning potential.”
+
+👉 Why Strong?
+
+Target audience defined
+Budget constraint included
+Structured output expected
+🔹 3️⃣ Study Plan Prompt
+❌ Weak Prompt
+
+“Help me study”
+
+👉 Problem:
+
+No subject
+No timeline
+No goal
+✅ Strong Prompt
+
+“Create a 30-day study plan to learn Machine Learning from basics to intermediate level. Include daily topics, practice tasks, and mini projects.”
+
+👉 Why Strong?
+
+Clear duration
+Defined subject
+Actionable plan
+🔹 4️⃣ Coding Help Prompt
+❌ Weak Prompt
+
+“Fix my code”
+
+👉 Problem:
+
+No code provided
+No error mentioned
+✅ Strong Prompt
+
+“I am getting ‘ModuleNotFoundError: No module named sklearn’ in VS Code while running Python. Explain the issue and give step-by-step solution.”
+
+👉 Why Strong?
+
+Exact error included
+Context provided
+Clear expectation

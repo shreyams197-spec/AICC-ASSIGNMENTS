@@ -1,0 +1,69 @@
+1. Problem Statement
+
+Shopping malls and retail businesses often struggle to understand different types of customers. Without proper segmentation, marketing efforts become ineffective.
+
+👉 This project aims to group customers based on their behavior so businesses can:
+
+Target the right audience
+Improve sales strategies
+Personalize offers
+
+
+2. Dataset
+
+We will use the Mall Customers Dataset, which contains:
+
+Customer ID
+Gender
+Age
+Annual Income (k$)
+Spending Score (1–100)
+
+👉 The key features used:
+
+Annual Income
+Spending Score
+
+
+3. Algorithm Used
+K-Means Clustering
+An unsupervised machine learning algorithm
+Groups similar data points into clusters
+Uses distance to form clusters
+
+👉 Why K-Means?
+
+Simple and efficient
+Works well for customer segmentation
+Easy to visualize
+
+
+4. Methodology
+Load dataset
+Select important features
+Use Elbow Method to find optimal clusters
+Apply K-Means algorithm
+Visualize clusters using graphs
+
+
+5. Expected Output
+
+The model will divide customers into groups such as:
+
+High income – High spending (Premium customers)
+Low income – High spending (Impulsive buyers)
+High income – Low spending (Careful customers)
+Low income – Low spending (Budget customers)
+Average income – Average spending (Regular customers)
+
+👉 Output includes:
+
+Clustered dataset
+Graph showing customer segments
+Insights for business decisions
+
+
+6. Applications
+Targeted marketing
+Customer behavior analysis
+Business strategy planning

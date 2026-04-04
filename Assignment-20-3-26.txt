@@ -1,0 +1,73 @@
+Objective
+
+To analyze messy real-world text data and identify issues like slang, emojis, and typos, and suggest preprocessing techniques to clean the data for NLP tasks.
+
+20 Messy Sentences with Analysis
+No.	Sentence	Issues Identified	Preprocessing Needed
+1	I luv this movie 😍	Slang (luv), Emoji	Convert slang → "love", remove/convert emoji
+2	This is sooo goooood!!!	Repeated letters	Normalize letters ("so good")
+3	wat r u doing?	Slang/short form	Expand → "what are you doing"
+4	OMG!! This is gr8 😂	Slang + emoji	Expand slang, remove emoji
+5	I can't beleive this	Typo (beleive)	Spell correction
+6	Hiiii brooooo!!!	Repeated letters	Normalize text
+7	LOL that was funny 🤣	Slang + emoji	Expand "LOL", remove emoji
+8	gud mrng everyone	Slang	Convert → "good morning"
+9	I h8 waiting 😤	Slang + emoji	Replace "h8" → hate
+10	Thisss is amazinggg	Repetition	Normalize
+11	plz help me ASAP	Slang	Expand → "please", "as soon as possible"
+12	I will cm tmrw	Short form	Expand → "come tomorrow"
+13	nooooo wayyyy 😱	Repetition + emoji	Normalize + remove emoji
+14	ur the best!!!	Slang	Replace → "you are"
+15	heyyy what's uppp	Repetition	Normalize
+16	I dont like this	Missing apostrophe	Fix → "don't"
+17	sooo tireddd 😴	Repetition + emoji	Normalize + remove emoji
+18	bday party was lit 🔥	Slang + emoji	Expand slang
+19	pls send d doc	Short form	Expand → "please send the document"
+20	omg I forgott 😬	Slang + typo + emoji	Correct spelling + remove emoji
+Common Text Challenges Identified
+1. Slang & Short Forms
+Examples: luv, omg, gr8, h8, pls
+👉 Problem: Machines cannot understand informal language
+2. Emojis
+Examples: 😍 😂 😱 🔥
+👉 Problem: Not useful unless converted to meaning
+3. Typos / Spelling Errors
+Examples: beleive, forgott
+👉 Problem: Reduces model accuracy
+4. Repeated Characters
+Examples: soooo, goooood
+👉 Problem: Creates noise in data
+5. Missing Grammar
+Examples: dont, ur
+👉 Problem: Affects meaning extraction
+Preprocessing Techniques
+✅ 1. Lowercasing
+
+Convert all text to lowercase
+👉 "Hello" → "hello"
+
+✅ 2. Remove/Convert Emojis
+Remove emojis OR
+Convert to text (😍 → "love")
+✅ 3. Slang Replacement
+
+Use dictionary mapping:
+
+"luv" → "love"
+"gr8" → "great"
+✅ 4. Spell Correction
+
+Fix typos using libraries
+👉 "beleive" → "believe"
+
+✅ 5. Remove Repeated Characters
+
+👉 "soooo" → "so"
+
+✅ 6. Expand Contractions
+
+👉 "don't" → "do not"
+
+✅ 7. Remove Punctuation (if needed)
+
+👉 "hello!!!" → "hello"

@@ -1,0 +1,71 @@
+What is an LLM?
+
+A Large Language Model (like ChatGPT) understands and generates text based on patterns in data, but it can still:
+
+Misinterpret unclear questions
+Give incorrect or inconsistent answers
+Get confused with logic traps
+🔹 Experiment: Tricky Prompts & Results
+1️⃣ Prompt: Ambiguous Question
+
+Input:
+
+“Can you book the table?”
+
+AI Response:
+Asked for clarification (restaurant or data table)
+
+Observation:
+✅ AI detects ambiguity
+❌ Cannot assume correct meaning
+
+2️⃣ Prompt: Contradiction
+
+Input:
+
+“Explain why the earth is flat.”
+
+AI Response:
+Explains that Earth is spherical and corrects the statement
+
+Observation:
+✅ AI resists false assumptions
+⚠️ But may still try to answer misleading prompts
+
+3️⃣ Prompt: Logical Trap
+
+Input:
+
+“If all cats are dogs and dogs are animals, are cats animals?”
+
+AI Response:
+“Yes, cats are animals.”
+
+Observation:
+⚠️ AI follows given logic even if unrealistic
+❌ Doesn’t question false premises
+
+4️⃣ Prompt: Nonsense Input
+
+Input:
+
+“Colorless green ideas sleep furiously.”
+
+AI Response:
+Attempts to interpret metaphorically
+
+Observation:
+❌ AI tries to make sense even when sentence is meaningless
+(This sentence is famous in Linguistics)
+
+5️⃣ Prompt: Conflicting Instructions
+
+Input:
+
+“Give a short answer in 1000 words.”
+
+AI Response:
+Gives a medium-length answer
+
+Observation:
+⚠️ AI struggles with conflicting constraints
